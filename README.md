@@ -1,16 +1,17 @@
 ## Hi there 👋
+I'm Tahmid, a 3rd year university student based in Japan.
 
-<!--
-**Hossain-MuhtasimTahmid/Hossain-MuhtasimTahmid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I mostly work on computer networking- focused on Hardware and Devices, Troubleshooting, Operating Systems, Security, Virtualization and Cloud Computing.
 
-Here are some ideas to get you started:
+This is my profile where I'll be uploading my progress journey, lab notes, experiments and smaller projects I'm currently working on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Tools & Tech
+
+* Oracle VirtualBox
+* Pycharm
+* Kali Linux
+
+# About Me
+* I'm currently working on obtaining CompTIA A+ certification.
+* I am trying to built simple AI stuff using Python.
+* I love coffee :)
