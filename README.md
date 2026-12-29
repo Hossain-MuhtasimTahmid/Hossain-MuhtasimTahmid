@@ -1,17 +1,16 @@
-## Hi there 👋
-I'm Tahmid, a 3rd year university student based in Japan.
+# Hi, I’m Tahmid
 
-I mostly work on computer networking- focused on Hardware and Devices, Troubleshooting, Operating Systems, Security, Virtualization and Cloud Computing.
+I’m a university student in Japan focused on **computer networking and IT support**. I like tracing everyday problems back to their cause. When a laptop connects to Wi-Fi but won’t load a website, for example, I want to know whether it received an IP address, can reach its gateway, and can resolve the site’s name.
 
-This is my profile where I'll be uploading my progress journey, lab notes, experiments and smaller projects I'm currently working on.
+## Explore my labs
 
-# Tools & Tech
+| Repository | What you’ll find |
+| --- | --- |
+| [IT Support Labs](https://github.com/Hossain-MuhtasimTahmid/it-support-labs) | My CompTIA A+ Core 1 notes and learning goals for TCP/IP, DNS, DHCP, and Windows and Linux troubleshooting. |
+| [IBM IT Core Skills](https://github.com/Hossain-MuhtasimTahmid/it-core-skills-IBM) | Coursework and practical notes on computer hardware, software setup, and networking fundamentals. |
 
-* Oracle VirtualBox
-* Pycharm
-* Kali Linux
+## What I’m working on
 
-# About Me
-* I'm currently working on obtaining CompTIA A+ certification.
-* I am trying to built simple AI stuff using Python.
-* I love coffee :)
+I’m preparing for **CompTIA A+** and using **Oracle VirtualBox** to explore operating systems, including Kali Linux. I also use **Python** and **PyCharm** for small AI experiments.
+
+I’d love to compare notes on home labs, network troubleshooting, or a good cup of coffee. You can reach me through the email on my profile.
