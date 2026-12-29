@@ -7,6 +7,7 @@ I’m a university student in Japan focused on **computer networking and IT supp
 | Project | What to look for |
 | --- | --- |
 | [Cisco networking lab](https://github.com/Hossain-MuhtasimTahmid/cisco-networking-labs) | Trace a failed ping across two LANs and diagnose a missing return path in Packet Tracer. |
+| [Vertical farming IT project](https://github.com/Hossain-MuhtasimTahmid/vertical-farming-it-project-management) | See how our team planned a 1,200-sensor rollout and reduced peak staffing from nine engineers to seven without extending the 39-week schedule. |
 | [Local voice assistant](https://github.com/Hossain-MuhtasimTahmid/local-ai-voice-assistant) | Follow speech from Whisper through Ollama to Piper. Try text mode to isolate audio problems. |
 | [University event database](https://github.com/Hossain-MuhtasimTahmid/university-event-management-system) | See how a PostgreSQL report distinguishes zero attendance from zero registrations across a nine-table schema. |
 
